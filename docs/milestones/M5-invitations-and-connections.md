@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Phase | C. Meeting and talking |
+| Phase | P1: Mobile MVP, marketing site and admin |
 | Previous milestone here | M4 |
 | Read | In `docs/requirements/`: `INVITATION_AND_CONNECTIONS`; `PRIVACY_AND_VISIBILITY` §2, §4; `USER_FLOWS` UF-05, UF-07, UF-09 |
 
@@ -12,7 +12,7 @@
 
 **1. Send**
 - S5.1.1 Send invitation with eligibility check against "Who can send me invitations" (DEC-053). _(needs `ejaab-api`)_ [F5.1]
-- S5.1.2 Daily limits shared across representatives (DEC-055). _(needs `ejaab-api`)_ [F5.1]
+- S5.1.2 Daily limits shared across representatives (DEC-055); everyone gets the Premium limit, about 30, in the free year (DEC-117). _(needs `ejaab-api`)_ [F5.1]
 - S5.1.3 Optional note with moderation and contact-detail blocking (DEC-058). _(needs `ejaab-api`)_ [F5.1]
 
 **2. Respond**
@@ -22,6 +22,7 @@
 
 **3. Afterwards**
 - S5.4.1 End connection; block; hide from a specific user. _(needs `ejaab-api`)_ [F5.4: DEC-016, DEC-057]
+- S5.4.2 Hide my profile from everyone, and show it again (DEC-061). _(needs `ejaab-api`)_ [F5.4: DEC-016, DEC-057]
 - S5.5.1 Closing status; close pending invitations; optional success consent. _(needs `ejaab-api`)_ [F5.5: DEC-059]
 - S5.7.1 Private: accepted connections only. Open: verified users who pass the invitation filter (DEC-175). _(needs `ejaab-api`)_ [F5.7: DEC-175, DEC-085]
 
@@ -31,6 +32,7 @@
 - Rejection, hiding, ending, blocking and deletion show the same message: "This profile is no longer available to you."
 - When an invitation is not allowed, the message never names the preference.
 - Tell the person about a wali before they accept.
+- In the free year everyone gets the Premium limit, about 30 invitations a day, not 10 (DEC-117).
 
 ## Acceptance criteria
 

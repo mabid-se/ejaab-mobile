@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Phase | B. Trusted profiles |
+| Phase | P1: Mobile MVP, marketing site and admin |
 | Previous milestone here | M2 |
 | Read | In `docs/requirements/`: `IDENTITY_VERIFICATION`; `USER_FLOWS` UF-01, UF-08 |
 

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Phase | A. Foundation |
+| Phase | P1: Mobile MVP, marketing site and admin |
 | Previous milestone here | Setup (`docs/SETUP.md`) |
 | Read | In `docs/requirements/`: `SECURITY_AND_COMPLIANCE` §1a; `USER_FLOWS` UF-01; `PROFILE_REQUIREMENTS` §1 |
 
@@ -15,7 +15,7 @@
 - S1.1.4 Translation files for all text and right-to-left-ready layout (DEC-125). _(also in `ejaab-web`, `ejaab-admin`)_ [F1.1]
 
 **2. Login**
-- S1.2.1 Email code sign-up and login. _(needs `ejaab-api`)_ [F1.2: DEC-106]
+- S1.2.1 Email code sign-up and login, with rate limiting (NFR-036). _(needs `ejaab-api`)_ [F1.2: DEC-106]
 - S1.2.4 Session handling and logout. _(needs `ejaab-api`)_ [F1.2: DEC-106]
 
 **3. Account**
