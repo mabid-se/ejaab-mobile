@@ -30,7 +30,7 @@ Screens call tRPC, and the tRPC server calls the Go API. The server is an Expo R
 
 ## Done when
 
-- [ ] The app opens on the owner's phone.
-- [ ] Lint, typecheck and test pass.
-- [ ] A relative import makes lint fail.
-- [ ] A small screen shows `ok` from the API, and a clear error when it is stopped.
+- [x] The app opens on the owner's phone.
+- [x] Lint, typecheck and test pass.
+- [x] A relative import makes lint fail.
+- [x] A small screen shows `ok` from the API, and a clear error when it is stopped.

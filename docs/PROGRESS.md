@@ -4,7 +4,7 @@ Update this file at the end of every slice.
 
 ## Done
 
-- **Setup:** Expo SDK 58 project with tRPC routes to the Go API. Still to check: the app on the owner's phone.
+- **Setup:** Expo SDK 58 project with tRPC routes to the Go API.
 
 ## Next
 
