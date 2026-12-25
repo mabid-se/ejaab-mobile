@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Phase | B. Trusted profiles |
+| Phase | P1: Mobile MVP, marketing site and admin |
 | Previous milestone here | M1 |
 | Read | In `docs/requirements/`: `PROFILE_REQUIREMENTS`, `PRIVACY_AND_VISIBILITY`, `USER_ROLES_AND_PERMISSIONS`; `USER_FLOWS` UF-01 to UF-03 |
 
@@ -39,6 +39,7 @@
 - S2.6.2 ID document upload and live selfie capture in the app (used here and in M3; DEC-096, DEC-097). _(needs `ejaab-api`)_ [F2.6: DEC-046 to DEC-050]
 - S2.6.3 Candidate consent link by email or share sheet, opening the app or a store-download page; consent screen with live selfie (DEC-048, DEC-108, DEC-176). An officer matches the selfie to the ID in M3. _(needs `ejaab-api`; also in `ejaab-web`)_ [F2.6: DEC-046 to DEC-050]
 - S2.6.4 Roles: Full manager, Assistant, Wali; candidate customises permissions. _(needs `ejaab-api`)_ [F2.6: DEC-046 to DEC-050]
+- S2.6.7 Basic push notifications: register the device and send generic text (DEC-152). _(needs `ejaab-api`)_ [F2.6: DEC-046 to DEC-050]
 - S2.6.5 Max 3 representatives; add/remove; candidate one-tap re-confirm; notifications of changes; activity history (DEC-047, DEC-050). _(needs `ejaab-api`)_ [F2.6: DEC-046 to DEC-050]
 
 ## Main rules
@@ -60,5 +61,4 @@ AC-PRF-002 to 005, 009, 011, 012; AC-MAT-008; AC-PRV-002; AC-ROL-003 to 006, 009
 
 ## Open points
 
-- **Notifications** are needed in S2.6.5, but push is planned in S6.6.1. Suggestion: build basic push here.
 - **Consent for religious data** (OQ-012) awaits legal review and may add a consent step to S2.2.1.

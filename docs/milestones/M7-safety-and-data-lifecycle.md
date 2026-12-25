@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Phase | D. Safe and live |
+| Phase | P1: Mobile MVP, marketing site and admin |
 | Previous milestone here | M6 |
 | Read | In `docs/requirements/`: `SECURITY_AND_COMPLIANCE`; `CHAT_AND_MODERATION` §7; `USER_FLOWS` UF-07, UF-10 |
 

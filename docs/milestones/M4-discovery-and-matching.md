@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Phase | C. Meeting and talking |
+| Phase | P1: Mobile MVP, marketing site and admin |
 | Previous milestone here | M3 |
 | Read | In `docs/requirements/`: `MATCHMAKING_REQUIREMENTS`, `AI_REQUIREMENTS`, `PRIVACY_AND_VISIBILITY`; `USER_FLOWS` UF-04 |
 
@@ -20,8 +20,11 @@
 - S4.2.4 Rough effect shown when setting a preference to Mandatory (DEC-185). _(needs `ejaab-api`)_ [F4.2: DEC-008, DEC-039, DEC-121]
 
 **3. Recommendations**
-- S4.4.2 Recommendations screen with explanations; "Not interested" (DEC-059). _(needs `ejaab-api`)_ [F4.4: DEC-100]
+- S4.4.2 Recommendations screen with explanations; "Not interested", which can be undone in settings (DEC-059). _(needs `ejaab-api`)_ [F4.4: DEC-100]
 - S4.4.3 Close matches section (DEC-185). _(needs `ejaab-api`)_ [F4.4: DEC-100]
+
+**4. Shortlist**
+- S4.5.1 Candidates, Full managers and Assistants can shortlist profiles. _(needs `ejaab-api`)_ [F4.5: DEC-046]
 
 ## Main rules
 
@@ -33,7 +36,3 @@
 ## Acceptance criteria
 
 AC-PRF-006, 007; AC-MAT-003, 009; AC-AI-001 to 003; AC-ROL-011; AC-PRV-003.
-
-## Open points
-
-- **Shortlist:** Assistants may shortlist (DEC-046), but no slice builds it.

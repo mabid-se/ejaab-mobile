@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Phase | D. Safe and live |
+| Phase | P1: Mobile MVP, marketing site and admin |
 | Previous milestone here | M7 |
 | Read | In `docs/requirements/`: `NON_FUNCTIONAL_REQUIREMENTS`; `SECURITY_AND_COMPLIANCE` |
 
