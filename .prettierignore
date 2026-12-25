@@ -1,0 +1,10 @@
+.claude
+.expo
+dist
+docs
+assets
+AGENTS.md
+CLAUDE.md
+bun.lock
+expo-env.d.ts
+src/types/api.ts

@@ -20,9 +20,13 @@ The tool may refuse a folder that already has files, so create it in a temporary
 - `.gitignore`: `.env*` except `.env.example`.
 - GitHub Actions: install with Bun, then lint, typecheck and test on every push.
 
-## 3. Reaching the API from a phone
+## 3. tRPC to Go API
 
-On a real phone, `localhost` means the phone itself. Use the laptop's Wi-Fi address instead, e.g. `EXPO_PUBLIC_API_URL=http://192.168.1.20:8080`, with both on the same Wi-Fi. Values starting with `EXPO_PUBLIC_` are visible inside the app, so never put a secret in one.
+Screens call tRPC, and the tRPC server calls the Go API. The server is an Expo Router API route (`web.output` is `server` in `app.json`), with the same folders as `ejaab-admin`.
+
+- **Development:** `bun run start` runs the app and the tRPC server together. The phone finds the server by itself when both are on the same Wi-Fi. Copy `.env.example` to `.env`: `API_URL=http://localhost:8080` works on a real phone too, because the laptop makes that call.
+- **Release:** the tRPC server must be hosted, and its address set as `origin` in the `expo-router` plugin in `app.json`. Without it, a release build can't reach any API. The host is not chosen yet.
+- `API_URL` is read only on the server. Never give it the `EXPO_PUBLIC_` prefix, which puts a value inside the app.
 
 ## Done when
 

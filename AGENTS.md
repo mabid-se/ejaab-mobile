@@ -40,7 +40,8 @@ Load the matching skill **before** starting that work, every time. Skipping one 
 ## Code rules
 
 - Absolute `@/` imports only; no `./` or `../`.
-- Hooks in `src/hooks` call the Go API with the generated types. Components never fetch. There is no tRPC here, because there is no Next.js server.
+- Call the Go API only through tRPC, as in `ejaab-admin`: screen → hook in `src/hooks` → `src/server/api/routers/<feature>.ts` → Go API. The routers run on a server as an Expo Router API route (`src/app/api/trpc/[trpc]+api.ts`), not on the phone. Components never fetch. This replaces the "mobile calls the Go API directly" rule in `docs/STANDARDS.md` §3 and the `call-api` skill.
+- App code imports only the `AppRouter` type from `src/server`, never its code.
 - No business rules in the app: the Go API decides, and the app displays.
 - Login tokens go in `expo-secure-store` only.
 - Components: 200 lines at most, display only. No inline styles, no nested ternaries.

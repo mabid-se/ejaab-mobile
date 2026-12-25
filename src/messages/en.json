@@ -1,0 +1,10 @@
+{
+  "home": {
+    "apiStatus": "API status",
+    "checking": "Checking…",
+    "retry": "Try again"
+  },
+  "errors": {
+    "apiUnavailable": "The API is not available. Please try again."
+  }
+}
