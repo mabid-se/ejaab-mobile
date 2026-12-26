@@ -11,7 +11,7 @@
 ## Slices in build order
 
 **1. Photos on the web**
-- S13.2.1 Candidate's choice: clear photos on the web, or mobile app only. _(needs `ejaab-api`; also in `ejaab-web`)_ [F13.2: DEC-183]
+- M13-04 Web photo choice: Candidate's choice: clear photos on the web, or mobile app only. _(needs `ejaab-api`; also in `ejaab-web`)_ [F13.2: DEC-183]
 
 ## Main rules
 

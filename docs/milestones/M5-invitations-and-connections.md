@@ -11,20 +11,20 @@
 ## Slices in build order
 
 **1. Send**
-- S5.1.1 Send invitation with eligibility check against "Who can send me invitations" (DEC-053). _(needs `ejaab-api`)_ [F5.1]
-- S5.1.2 Daily limits shared across representatives (DEC-055); everyone gets the Premium limit, about 30, in the free year (DEC-117). _(needs `ejaab-api`)_ [F5.1]
-- S5.1.3 Optional note with moderation and contact-detail blocking (DEC-058). _(needs `ejaab-api`)_ [F5.1]
+- M5-01 Send invitation: Send invitation with eligibility check against "Who can send me invitations" (DEC-053). _(needs `ejaab-api`)_ [F5.1]
+- M5-02 Daily invitation limits: Daily limits shared across representatives (DEC-055); everyone gets the Premium limit, about 30, in the free year (DEC-117). _(needs `ejaab-api`)_ [F5.1]
+- M5-03 Invitation note: Optional note with moderation and contact-detail blocking (DEC-058). _(needs `ejaab-api`)_ [F5.1]
 
 **2. Respond**
-- S5.6.1 Invitation and relationship event history, including acting representative. _(needs `ejaab-api`)_ [F5.6: DEC-017]
-- S5.2.1 Accept (candidate only), reject, withdraw (DEC-046, DEC-057). _(needs `ejaab-api`)_ [F5.2]
-- S5.2.2 Rejection effects and generic "no longer available" message (DEC-015). _(needs `ejaab-api`)_ [F5.2]
+- M5-11 Invitation history: Invitation and relationship event history, including acting representative. _(needs `ejaab-api`)_ [F5.6: DEC-017]
+- M5-04 Accept, reject, withdraw: Accept (candidate only), reject, withdraw (DEC-046, DEC-057). _(needs `ejaab-api`)_ [F5.2]
+- M5-05 Rejection effects: Rejection effects and generic "no longer available" message (DEC-015). _(needs `ejaab-api`)_ [F5.2]
 
 **3. Afterwards**
-- S5.4.1 End connection; block; hide from a specific user. _(needs `ejaab-api`)_ [F5.4: DEC-016, DEC-057]
-- S5.4.2 Hide my profile from everyone, and show it again (DEC-061). _(needs `ejaab-api`)_ [F5.4: DEC-016, DEC-057]
-- S5.5.1 Closing status; close pending invitations; optional success consent. _(needs `ejaab-api`)_ [F5.5: DEC-059]
-- S5.7.1 Private: accepted connections only. Open: verified users who pass the invitation filter (DEC-175). _(needs `ejaab-api`)_ [F5.7: DEC-175, DEC-085]
+- M5-08 End, block, hide: End connection; block; hide from a specific user. _(needs `ejaab-api`)_ [F5.4: DEC-016, DEC-057]
+- M5-09 Hide my profile: Hide my profile from everyone, and show it again (DEC-061). _(needs `ejaab-api`)_ [F5.4: DEC-016, DEC-057]
+- M5-10 Found my match: Closing status; close pending invitations; optional success consent. _(needs `ejaab-api`)_ [F5.5: DEC-059]
+- M5-12 Phone number visibility: Private: accepted connections only. Open: verified users who pass the invitation filter (DEC-175). _(needs `ejaab-api`)_ [F5.7: DEC-175, DEC-085]
 
 ## Main rules
 

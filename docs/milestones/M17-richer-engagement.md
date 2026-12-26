@@ -11,13 +11,13 @@
 ## Slices in build order
 
 **1. Who viewed my profile**
-- S17.1.1 Opt-in setting that works both ways: you see viewers only if your own views are visible. _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.1: DEC-090]
-- S17.1.2 List of viewers, for Premium (DEC-115). _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.1: DEC-090]
+- M17-01 Profile view opt-in: Opt-in setting that works both ways: you see viewers only if your own views are visible. _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.1: DEC-090]
+- M17-02 Profile viewer list: List of viewers, for Premium (DEC-115). _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.1: DEC-090]
 
 **2. Voice and video**
-- S17.2.1 Voice notes in chat. _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.2: DEC-077]
-- S17.2.2 One-to-one video calls. _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.2: DEC-077]
-- S17.2.3 Wali can join a video call. _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.2: DEC-077]
+- M17-03 Voice notes: Voice notes in chat. _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.2: DEC-077]
+- M17-04 Video calls: One-to-one video calls. _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.2: DEC-077]
+- M17-05 Wali video access: Wali can join a video call. _(needs `ejaab-api`; also in `ejaab-web`)_ [F17.2: DEC-077]
 
 ## Main rules
 

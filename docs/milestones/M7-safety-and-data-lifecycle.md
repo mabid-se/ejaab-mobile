@@ -11,18 +11,18 @@
 ## Slices in build order
 
 **1. Reports**
-- S7.1.1 Report user and report message, with categories and evidence. _(needs `ejaab-api`)_ [F7.1]
-- S7.2.2 Enforcement ladder: warning, restriction, suspension, ban. _(needs `ejaab-api`; also in `ejaab-admin`)_ [F7.2: DEC-079]
-- S7.2.3 Appeals reviewed by a different moderator. _(needs `ejaab-api`; also in `ejaab-admin`)_ [F7.2: DEC-079]
+- M7-01 Report users and messages: Report user and report message, with categories and evidence. _(needs `ejaab-api`)_ [F7.1]
+- M7-03 Enforcement ladder: warning, restriction, suspension, ban. _(needs `ejaab-api`; also in `ejaab-admin`)_ [F7.2: DEC-079]
+- M7-04 Appeals review: Appeals reviewed by a different moderator. _(needs `ejaab-api`; also in `ejaab-admin`)_ [F7.2: DEC-079]
 
 **2. Account**
-- S7.3.1 Deactivate and reactivate. _(needs `ejaab-api`)_ [F7.3: DEC-061, DEC-080, DEC-082]
-- S7.3.2 Delete with subscription warning; restore within 3 months. _(needs `ejaab-api`)_ [F7.3: DEC-061, DEC-080, DEC-082]
-- S7.6.1 New-device alerts; active sessions with remote logout. _(needs `ejaab-api`)_ [F7.6: DEC-107]
+- M7-07 Deactivate and reactivate. _(needs `ejaab-api`)_ [F7.3: DEC-061, DEC-080, DEC-082]
+- M7-08 Delete and restore account: Delete with subscription warning; restore within 3 months. _(needs `ejaab-api`)_ [F7.3: DEC-061, DEC-080, DEC-082]
+- M7-15 Device alerts and sessions: New-device alerts; active sessions with remote logout. _(needs `ejaab-api`)_ [F7.6: DEC-107]
 
 **3. Screenshots**
-- S7.5.1 Android block for photos and chats. [F7.5: DEC-083, DEC-131]
-- S7.5.2 iOS recording block, screenshot detection, warning, logging and owner notification. _(needs `ejaab-api`)_ [F7.5: DEC-083, DEC-131]
+- M7-13 Android screenshot block: Android block for photos and chats. [F7.5: DEC-083, DEC-131]
+- M7-14 iOS screenshot detection: iOS recording block, screenshot detection, warning, logging and owner notification. _(needs `ejaab-api`)_ [F7.5: DEC-083, DEC-131]
 
 ## Main rules
 

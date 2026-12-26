@@ -11,7 +11,7 @@
 ## Slices in build order
 
 **1. Verification on the web**
-- S10.3.2 Hand-off to the phone by QR code when the webcam check fails. _(needs `ejaab-api`; also in `ejaab-web`)_ [F10.3: DEC-096, DEC-183]
+- M10-09 QR phone hand-off: Hand-off to the phone by QR code when the webcam check fails. _(needs `ejaab-api`; also in `ejaab-web`)_ [F10.3: DEC-096, DEC-183]
 
 ## Main rules
 

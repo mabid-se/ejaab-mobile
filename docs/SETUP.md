@@ -15,7 +15,7 @@ The tool may refuse a folder that already has files, so create it in a temporary
 - `app.json`: name `Ejaab`, slug `ejaab`, scheme `ejaab`, iOS `bundleIdentifier` and Android `package` both `app.ejaab`.
 - `tsconfig.json`: strict mode, and `@/*` pointing to `./src/*`. Keep app code in `src/`.
 - ESLint: the relative-import rule from `docs/STANDARDS.md` §2, plus `no-nested-ternary`. Change the starter files to match.
-- Prettier, and scripts for `lint`, `format`, `typecheck` and `test`. The test tool is chosen in the S1.1.1 spec.
+- Prettier, and scripts for `lint`, `format`, `typecheck` and `test`. The test tool is chosen in the M1-01 spec.
 - `generate:api`: `openapi-typescript ../ejaab-api/openapi.yaml -o src/types/api.ts`. Commit the generated file, because GitHub can't see the other repository.
 - `.gitignore`: `.env*` except `.env.example`.
 - GitHub Actions: install with Bun, then lint, typecheck and test on every push.

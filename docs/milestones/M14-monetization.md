@@ -11,17 +11,17 @@
 ## Slices in build order
 
 **1. Subscriptions in the apps**
-- S14.1.2 Buy and restore Premium with Apple and Google in-app purchases, priced per country. _(needs `ejaab-api`)_ [F14.1: DEC-115, DEC-116, DEC-118]
-- S14.1.4 Subscription kept through account deletion and restore, with the store billing warning (DEC-080, DEC-082). _(needs `ejaab-api`)_ [F14.1: DEC-115, DEC-116, DEC-118]
+- M14-02 In-app purchases: Buy and restore Premium with Apple and Google in-app purchases, priced per country. _(needs `ejaab-api`)_ [F14.1: DEC-115, DEC-116, DEC-118]
+- M14-04 Subscription after deletion: Subscription kept through account deletion and restore, with the store billing warning (DEC-080, DEC-082). _(needs `ejaab-api`)_ [F14.1: DEC-115, DEC-116, DEC-118]
 
 **2. Free and Premium limits**
-- S14.3.2 Contact-view counting; viewing the same profile again is free. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.3: DEC-117]
-- S14.3.3 Advanced search filters for Premium. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.3: DEC-117]
-- S14.3.5 Plan screen: what is included and what is left. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.3: DEC-117]
+- M14-08 Contact-view counting: Contact-view counting; viewing the same profile again is free. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.3: DEC-117]
+- M14-09 Advanced search filters: Advanced search filters for Premium. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.3: DEC-117]
+- M14-11 Plan screen: what is included and what is left. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.3: DEC-117]
 
 **3. Move from free to paid**
-- S14.4.1 One free month of Premium for every existing user, and for new users from sign-up. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.4: DEC-113, DEC-114]
-- S14.4.2 Founding-member discount. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.4: DEC-113, DEC-114]
+- M14-12 Free Premium month: One free month of Premium for every existing user, and for new users from sign-up. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.4: DEC-113, DEC-114]
+- M14-13 Founding-member discount. _(needs `ejaab-api`; also in `ejaab-web`)_ [F14.4: DEC-113, DEC-114]
 
 ## Main rules
 
@@ -41,4 +41,4 @@ AC-MON-001 to 004.
 
 ## Open points
 
-- **"Advanced filters"** (S14.3.3): which filters are Premium is not decided.
+- **"Advanced filters"** (M14-09): which filters are Premium is not decided.

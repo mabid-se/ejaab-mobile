@@ -11,12 +11,12 @@
 ## Slices in build order
 
 **1. More languages**
-- S18.1.1 Urdu, including explanations, emails and notifications. _(needs `ejaab-api`; also in `ejaab-web`)_ [F18.1: DEC-110, DEC-125]
-- S18.1.2 Arabic, including explanations, emails and notifications. _(needs `ejaab-api`; also in `ejaab-web`)_ [F18.1: DEC-110, DEC-125]
+- M18-01 Urdu language: Urdu, including explanations, emails and notifications. _(needs `ejaab-api`; also in `ejaab-web`)_ [F18.1: DEC-110, DEC-125]
+- M18-02 Arabic language: Arabic, including explanations, emails and notifications. _(needs `ejaab-api`; also in `ejaab-web`)_ [F18.1: DEC-110, DEC-125]
 
 **2. Paid messaging**
-- S18.2.1 Login code by SMS or WhatsApp. _(needs `ejaab-api`; also in `ejaab-web`)_ [F18.2]
-- S18.2.2 Consent link sent by SMS or WhatsApp. _(needs `ejaab-api`; also in `ejaab-web`)_ [F18.2]
+- M18-03 Phone login code: Login code by SMS or WhatsApp. _(needs `ejaab-api`; also in `ejaab-web`)_ [F18.2]
+- M18-04 Phone consent link: Consent link sent by SMS or WhatsApp. _(needs `ejaab-api`; also in `ejaab-web`)_ [F18.2]
 
 ## Main rules
 

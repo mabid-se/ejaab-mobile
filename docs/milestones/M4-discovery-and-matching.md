@@ -11,20 +11,20 @@
 ## Slices in build order
 
 **1. Search**
-- S4.1.1 Search with the searcher's filters; opposite gender only. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
-- S4.1.2 Exclusion rules: blocks, hides, rejections, ended connections, Not interested, Found my match, hidden profiles. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
-- S4.1.3 Blurred cards for unverified users (DEC-054). _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
-- S4.1.4 Field visibility enforcement on profile view. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
+- M4-01 Search with filters: Search with the searcher's filters; opposite gender only. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
+- M4-02 Search exclusion rules: Exclusion rules: blocks, hides, rejections, ended connections, Not interested, Found my match, hidden profiles. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
+- M4-03 Blurred cards: Blurred cards for unverified users (DEC-054). _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
+- M4-04 Profile view visibility: Field visibility enforcement on profile view. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
 
 **2. Preferences**
-- S4.2.4 Rough effect shown when setting a preference to Mandatory (DEC-185). _(needs `ejaab-api`)_ [F4.2: DEC-008, DEC-039, DEC-121]
+- M4-08 Mandatory effect preview: Rough effect shown when setting a preference to Mandatory (DEC-185). _(needs `ejaab-api`)_ [F4.2: DEC-008, DEC-039, DEC-121]
 
 **3. Recommendations**
-- S4.4.2 Recommendations screen with explanations; "Not interested", which can be undone in settings (DEC-059). _(needs `ejaab-api`)_ [F4.4: DEC-100]
-- S4.4.3 Close matches section (DEC-185). _(needs `ejaab-api`)_ [F4.4: DEC-100]
+- M4-12 Recommendations screen: Recommendations screen with explanations; "Not interested", which can be undone in settings (DEC-059). _(needs `ejaab-api`)_ [F4.4: DEC-100]
+- M4-13 Close matches: Close matches section (DEC-185). _(needs `ejaab-api`)_ [F4.4: DEC-100]
 
 **4. Shortlist**
-- S4.5.1 Candidates, Full managers and Assistants can shortlist profiles. _(needs `ejaab-api`)_ [F4.5: DEC-046]
+- M4-14 Profile shortlist: Candidates, Full managers and Assistants can shortlist profiles. _(needs `ejaab-api`)_ [F4.5: DEC-046]
 
 ## Main rules
 

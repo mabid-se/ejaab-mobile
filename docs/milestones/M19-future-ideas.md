@@ -11,16 +11,16 @@
 ## Slices in build order
 
 **1. "Married" status**
-- S19.1.1 "Married" status with its safeguards, only after legal review. _(needs `ejaab-api`; also in `ejaab-web`, `ejaab-admin`)_ [F19.1: DEC-044]
+- M19-01 Married status: "Married" status with its safeguards, only after legal review. _(needs `ejaab-api`; also in `ejaab-web`, `ejaab-admin`)_ [F19.1: DEC-044]
 
 **2. Learning from behaviour**
-- S19.2.1 Recommendations that learn from user behaviour, with clear disclosure. _(needs `ejaab-api`; also in `ejaab-web`)_ [F19.2: DEC-101]
+- M19-02 Behaviour-based recommendations: Recommendations that learn from user behaviour, with clear disclosure. _(needs `ejaab-api`; also in `ejaab-web`)_ [F19.2: DEC-101]
 
 **3. Video protection**
-- S19.3.1 Video DRM, only if video content is added. _(also in `ejaab-web`)_ [F19.3: DEC-083]
+- M19-03 Video DRM: Video DRM, only if video content is added. _(also in `ejaab-web`)_ [F19.3: DEC-083]
 
 **4. Compatibility score**
-- S19.4.1 Numeric compatibility score, only with a validated method. _(needs `ejaab-api`; also in `ejaab-web`)_ [F19.4: DEC-009]
+- M19-04 Compatibility score: Numeric compatibility score, only with a validated method. _(needs `ejaab-api`; also in `ejaab-web`)_ [F19.4: DEC-009]
 
 ## Main rules
 

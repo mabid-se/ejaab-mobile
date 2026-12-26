@@ -11,13 +11,13 @@
 ## Slices in build order
 
 **1. Test**
-- S8.1.1 End-to-end test run against all acceptance criteria. _(needs `ejaab-api`; also in `ejaab-web`, `ejaab-admin`)_ [F8.1]
-- S8.1.2 Real-device testing on Android and iOS; fix critical bugs. [F8.1]
+- M8-01 End-to-end tests: End-to-end test run against all acceptance criteria. _(needs `ejaab-api`; also in `ejaab-web`, `ejaab-admin`)_ [F8.1]
+- M8-02 Real-device testing: Real-device testing on Android and iOS; fix critical bugs. [F8.1]
 
 **2. Store release**
-- S8.2.2 App store privacy labels. [F8.2]
-- S8.3.1 Store listings for Pakistan only (DEC-173). [F8.3]
-- S8.3.2 Final submission to App Store and Play Store. [F8.3]
+- M8-04 Store privacy labels: App store privacy labels. [F8.2]
+- M8-05 Pakistan store listings: Store listings for Pakistan only (DEC-173). [F8.3]
+- M8-06 Final store submission: Final submission to App Store and Play Store. [F8.3]
 
 ## Main rules
 

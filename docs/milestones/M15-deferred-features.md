@@ -11,10 +11,10 @@
 ## Slices in build order
 
 **1. Representative with several candidates**
-- S15.1.2 Profile switcher. _(also in `ejaab-web`)_ [F15.1: DEC-051]
+- M15-02 Profile switcher. _(also in `ejaab-web`)_ [F15.1: DEC-051]
 
 **2. iOS photo protection**
-- S15.3.1 iOS secure layer for profile photos and chat images, with fallback to detection. [F15.3: DEC-083]
+- M15-04 iOS photo protection: iOS secure layer for profile photos and chat images, with fallback to detection. [F15.3: DEC-083]
 
 ## Main rules
 
