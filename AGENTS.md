@@ -60,5 +60,6 @@ Load the matching skill **before** starting that work, every time. Skipping one 
 | `docs/requirements/` | What the product must do. Read only the files a slice needs |
 | `docs/requirements/OPEN_QUESTIONS_AND_DECISIONS.md` | The meaning of every DEC-xxx. Search it for the number; don't read it all |
 | `docs/SETUP.md` | One-time project setup |
+| `docs/EXPO_SETUP.md`, `docs/PUSH_SETUP.md`, `docs/STORE_ACCOUNTS_SETUP.md` | What the owner sets up: Expo account and app key, notifications, store accounts |
 
 `docs/STANDARDS.md`, `docs/requirements/`, `docs/prompts/`, the spec template and `.claude/skills/` are **generated copies: do not edit them**. The masters are in the owner's `ejaab-requirements` folder; propose changes to the owner. Some documents mention files that exist only there.
