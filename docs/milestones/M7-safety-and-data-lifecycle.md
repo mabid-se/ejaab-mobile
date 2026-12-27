@@ -17,7 +17,7 @@
 
 **2. Account**
 - M7-07 Deactivate and reactivate. _(needs `ejaab-api`)_ [F7.3: DEC-061, DEC-080, DEC-082]
-- M7-08 Delete and restore account: Delete with subscription warning; restore within 3 months. _(needs `ejaab-api`)_ [F7.3: DEC-061, DEC-080, DEC-082]
+- M7-08 Delete and restore account: Delete with subscription warning; restore within 1 year. _(needs `ejaab-api`)_ [F7.3: DEC-061, DEC-080, DEC-082]
 - M7-15 Device alerts and sessions: New-device alerts; active sessions with remote logout. _(needs `ejaab-api`)_ [F7.6: DEC-107]
 
 **3. Screenshots**
