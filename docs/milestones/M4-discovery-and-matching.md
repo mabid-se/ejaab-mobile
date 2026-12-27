@@ -14,7 +14,7 @@
 - M4-01 Search with filters: Search with the searcher's filters; opposite gender only. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
 - M4-02 Search exclusion rules: Exclusion rules: blocks, hides, rejections, ended connections, Not interested, Found my match, hidden profiles. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
 - M4-03 Blurred cards: Blurred cards for unverified users (DEC-054). _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
-- M4-04 Profile view visibility: Field visibility enforcement on profile view. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
+- M4-04 Profile view visibility: Field visibility enforcement on profile view. Also adds the level "Selected users", moved here from M2-14 and M2-15. _(needs `ejaab-api`)_ [F4.1: DEC-053, DEC-067]
 
 **2. Preferences**
 - M4-08 Mandatory effect preview: Rough effect shown when setting a preference to Mandatory (DEC-185). _(needs `ejaab-api`)_ [F4.2: DEC-008, DEC-039, DEC-121]
