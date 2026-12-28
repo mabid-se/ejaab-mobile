@@ -20,3 +20,4 @@ These need nothing from the API beyond `/health`, so they can start now:
 - **M1-07 and M1-08** Google and Apple sign-in: also need developer credentials (owner). See `docs/EXPO_SETUP.md`, and for Apple `docs/STORE_ACCOUNTS_SETUP.md`
 - **M2-23** Push notifications: the owner does `docs/PUSH_SETUP.md` first
 - **Any release build:** waits for a host for the tRPC server (owner). See `docs/SETUP.md` §3
+- **M3** Verification and approval: comes after M1 and M2 here. Its endpoints are in `openapi.yaml`. Each slice waits for the same slice in `ejaab-api`; the order in `docs/milestones/` already matches its order
