@@ -15,7 +15,7 @@ Launch the mobile apps in Pakistan with full trust, privacy and safety.
 |---|---|---|
 | M1: Foundation and Access | 10 | [M1-foundation-and-access.md](M1-foundation-and-access.md) |
 | M2: Profiles and Representatives | 22 | [M2-profiles-and-representatives.md](M2-profiles-and-representatives.md) |
-| M3: Verification and Approval | 6 | [M3-verification-and-approval.md](M3-verification-and-approval.md) |
+| M3: Verification and Approval | 8 | [M3-verification-and-approval.md](M3-verification-and-approval.md) |
 | M4: Discovery and Matching | 8 | [M4-discovery-and-matching.md](M4-discovery-and-matching.md) |
 | M5: Invitations and Connections | 10 | [M5-invitations-and-connections.md](M5-invitations-and-connections.md) |
 | M6: Chat | 12 | [M6-chat.md](M6-chat.md) |
@@ -63,7 +63,7 @@ Ideas that need legal review or proof first.
 |---|---|---|
 | M19: Future Ideas | 4 | [M19-future-ideas.md](M19-future-ideas.md) |
 
-Total here: 108 slices. Plans for P3 to P5 may change after launch.
+Total here: 110 slices. Plans for P3 to P5 may change after launch.
 
 ## How these files fit with the others
 
@@ -77,4 +77,4 @@ Total here: 108 slices. Plans for P3 to P5 may change after launch.
 
 ## Which repository goes first
 
-`ejaab-api` leads, one slice at a time. A slice marked "needs `ejaab-api`" can start once its endpoints are in `../ejaab-api/openapi.yaml`.
+`ejaab-api` leads, one slice at a time. A slice marked "needs `ejaab-api`" can start once the same slice has ✅ in `../ejaab-api/docs/milestones/`. If the API has no slice with that ID, its endpoints must be in `../ejaab-api/openapi.yaml`. Otherwise stop and tell the owner which API slice is missing.
