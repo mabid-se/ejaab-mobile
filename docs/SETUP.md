@@ -20,13 +20,19 @@ The tool may refuse a folder that already has files, so create it in a temporary
 - `.gitignore`: `.env*` except `.env.example`.
 - GitHub Actions: install with Bun, then lint, typecheck and test on every push.
 
-## 3. tRPC to Go API
+## 3. App to Go API
 
-Screens call tRPC, and the tRPC server calls the Go API. The server is an Expo Router API route (`web.output` is `server` in `app.json`), with the same folders as `ejaab-admin`.
+The app calls the Go API directly, with no server in between (DEC-199). `EXPO_PUBLIC_API_URL` in `.env` is the address.
 
-- **Development:** `bun run start` runs the app and the tRPC server together. The phone finds the server by itself when both are on the same Wi-Fi. Copy `.env.example` to `.env`: `API_URL=http://localhost:8080` works on a real phone too, because the laptop makes that call.
-- **Release:** the tRPC server must be hosted, and its address set as `origin` in the `expo-router` plugin in `app.json`. Without it, a release build can't reach any API. The host is not chosen yet.
-- `API_URL` is read only on the server. Never give it the `EXPO_PUBLIC_` prefix, which puts a value inside the app.
+1. Copy `.env.example` to `.env`.
+2. Run `ipconfig` on the laptop and find the "IPv4 Address" of the Wi-Fi, e.g. `192.168.1.20`.
+3. In `.env`, write `EXPO_PUBLIC_API_URL=http://192.168.1.20:8080`. `localhost` doesn't work on a phone, because there it means the phone itself.
+4. Connect the phone to the same Wi-Fi and start the Go API. If Windows asks, allow it on private networks.
+5. Run `bun run start --clear`.
+
+- The laptop's address can change. If the app can't reach the API any more, repeat steps 2, 3 and 5.
+- **Web preview:** `bun run web` can't reach the API, because a browser blocks calls to another address. Use a phone or an emulator.
+- **Release:** the address must be the live API, with `https`.
 
 ## Done when
 

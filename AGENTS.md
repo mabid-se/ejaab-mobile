@@ -48,8 +48,8 @@ The owner approves a whole milestone at once. One session drafts all its specs, 
 ## Code rules
 
 - Absolute `@/` imports only; no `./` or `../`.
-- Call the Go API only through tRPC, as in `ejaab-admin`: screen → hook in `src/hooks` → `src/server/api/routers/<feature>.ts` → Go API. The routers run on a server as an Expo Router API route (`src/app/api/trpc/[trpc]+api.ts`), not on the phone. Components never fetch. This replaces the "mobile calls the Go API directly" rule in `docs/STANDARDS.md` §3 and the `call-api` skill.
-- App code imports only the `AppRouter` type from `src/server`, never its code.
+- Call the Go API directly (DEC-199): screen → hook in `src/hooks` → `callApi` in `src/lib/api.ts` → Go API. Screens and components never fetch.
+- `EXPO_PUBLIC_` values end up inside the app, where anyone can read them. Never put a secret there.
 - No business rules in the app: the Go API decides, and the app displays.
 - Login tokens go in `expo-secure-store` only.
 - Components: 200 lines at most, display only. No inline styles, no nested ternaries.
