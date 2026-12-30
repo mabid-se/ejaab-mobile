@@ -1,17 +1,19 @@
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 
 import { useColorScheme } from '@/hooks/use-color-scheme';
-import TRPCReactProvider from '@/trpc/react';
+
+const queryClient = new QueryClient();
 
 const RootLayout = () => {
   const colorScheme = useColorScheme();
 
   return (
-    <TRPCReactProvider>
+    <QueryClientProvider client={queryClient}>
       <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
         <Stack screenOptions={{ headerShown: false }} />
       </ThemeProvider>
-    </TRPCReactProvider>
+    </QueryClientProvider>
   );
 };
 

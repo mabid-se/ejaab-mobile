@@ -3,7 +3,7 @@
 # Open Questions & Decisions Log
 
 **Project:** Ejaab (ejaab.app): Global Muslim Matrimonial Platform
-**Last updated:** 2026-12-29 · verification and approval details (DEC-194 to DEC-197), milestone workflow (DEC-198)
+**Last updated:** 2026-12-31 · mobile API calls (DEC-199), search and matching details (DEC-200 to DEC-202)
 
 Legend:
 - **Confirmed**: approved by the product owner. Changes require explicit discussion.
@@ -169,6 +169,10 @@ The Dependencies column records links at the time of each decision; some questio
 | DEC-196 | ID document expiry | The officer enters the expiry date. The user is reminded once, 30 days before (admin-configurable, 1 to 90). On expiry the profile is hidden until a new document is verified, unless one already waits for an officer | No sudden surprise; nobody stays live with an expired ID | DEC-097, DEC-098 | M3 specs 2026-12-29 |
 | DEC-197 | Final ID rejections | Under 18, a fake document and an ID that another candidate profile already uses are final. After any other rejection the user can send again. Two candidate profiles can't use the same ID | Honest mistakes can be fixed; one person, one profile | DEC-068, DEC-080, DEC-096 | M3 specs 2026-12-29 |
 | DEC-198 | Milestone workflow | In every project, one session drafts the specs of a whole milestone and the owner approves them together. Then each slice is built in its own session, on its own branch, and pushed when every check passes. The owner opens one pull request per milestone. **Mockup slices are separate:** one at a time with the owner. An app starts a slice only when the same slice is done in `ejaab-api` | Fewer interruptions for the owner; designs still get their feedback | DEC-157, DEC-192 | Owner 2026-12-29 |
+| DEC-199 | Mobile API calls | The mobile app calls the Go API directly, without a tRPC server of its own. Web and admin keep their tRPC routes (DEC-190) | No extra server to host for a release; the API sees each user's own internet address, which the login limit and approximate location need | DEC-139, DEC-190 | Owner 2026-12-31 |
+| DEC-200 | Search and visibility details | Someone who hides or did not answer a filtered question is not in the results. Unverified users can filter only on age, country, city and profession. Each candidate has one list of selected people for all fields and photos, at most 100 | A filter must not reveal a hidden answer; blurred cards must not reveal more than they show | DEC-053, DEC-054, DEC-088 | M4 specs 2026-12-30 |
+| DEC-201 | Missing and hidden answers in matching | No answer counts as a Conflict, so it fails a Mandatory preference. Hidden answers are used for matching, but an explanation never shows or mentions them | A dealbreaker must be certain; privacy stays with the candidate | DEC-008, DEC-039, DEC-088, DEC-184 | M4 specs 2026-12-30 |
+| DEC-202 | Recommendation details | At most 10 a day at first. New people come first, then those shown longest ago. Only people whose own profile is discoverable get recommendations. "Not interested" and the shortlist are for the candidate and representatives who may shortlist, and both lists show who added each person. The effect of a Mandatory preference is shown in words: under 25% hidden is few, up to 50% some, more is most; with fewer than 20 people to compare, nothing is said | Fresh suggestions, and one clear rule for families | DEC-046, DEC-059, DEC-100, DEC-185 | M4 specs 2026-12-30 |
 
 ---
 
